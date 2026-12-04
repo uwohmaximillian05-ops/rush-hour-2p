@@ -1,0 +1,11 @@
+# Two-Player Rush Hour Sample Board (6 rows x 12 cols)
+# Format: rows cols exitARow exitACol exitBRow exitBCol
+6 12 2 11 3 0
+# Vehicles: id row col length HORIZONTAL|VERTICAL HERO_A|HERO_B|NONE
+A 2 1 2 HORIZONTAL HERO_A
+B 3 9 2 HORIZONTAL HERO_B
+C 0 4 3 VERTICAL NONE
+D 1 7 3 VERTICAL NONE
+E 0 0 2 VERTICAL NONE
+F 4 2 2 HORIZONTAL NONE
+G 3 5 3 VERTICAL NONE
